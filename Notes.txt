@@ -1,0 +1,56 @@
+To start the environment: 
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+
+Environment is important because it all the pip packages local. 
+Do not need to disable it. 
+
+
+Disney QA Difference Report
+==================================
+
+Formatting/spacing issues ignored. Only actual data differences are listed.
+
+Summary of Differences
+----------------------
+
+#1  Missing Entry
+   Description: "Genie - Aladdin"
+   Present In: DatabaseNames.txt
+   Missing From: ListNames.txt
+
+#2  Missing Entry
+   Description: "Moana - Moana"
+   Present In: DatabaseNames.txt
+   Missing From: ListNames.txt
+
+#3  Duplicate Entry
+   Description: "Anna - Frozen" appears twice
+   Present In: ListNames.txt
+   Missing From: —
+
+#4  Case Difference
+   Description: "rafiki - The Lion King" (lowercase 'r')
+   Present In: ListNames.txt
+   Correct In: DatabaseNames.txt ("Rafiki - The Lion King")
+
+#5  Typo / Spelling Error
+   Description: "Balo - The Jungle Book" (missing one 'o')
+   Present In: DatabaseNames.txt
+   Correct In: ListNames.txt ("Baloo - The Jungle Book")
+
+#6  Extra Entry (if not intentional)
+   Description: "Moana - Moana"
+   Present In: DatabaseNames.txt
+   Missing From: ListNames.txt
+
+-----------------------------------
+Summary Totals:
+- Missing records: 2
+- Duplicate records: 1
+- Case mismatches: 1
+- Typographical errors: 1
+- Extra entries: 1
+-----------------------------------
+Total Differences: 6
